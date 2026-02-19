@@ -1,5 +1,5 @@
 # HR+Map-Data-Analysis-Dashboard-Report
-A collection of data analytics projects exploring workforce dynamics and demographic trends, built using real-world datasets with practical business and insights.
+A collection of data analytics projects exploring workforce dynamics and demographic trends, built using real-world datasets with practical business and insights. Power BI was used for this project.
 ---
 
 ## 🗂️ Projects
