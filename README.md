@@ -97,6 +97,7 @@ A comparative geographic analysis of Nigeria's population growth across 35 state
 ---
 
 ## 🛠️ Tools & Skills
+- Power BI
 - Data Cleaning & Transformation
 - Descriptive Statistics & Trend Analysis
 - Dashboard / Report Design
